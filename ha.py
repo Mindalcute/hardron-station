@@ -5,13 +5,22 @@ import datetime
 import pandas as pd
 import plotly.express as px
 
-# 페이지 설정
+# PWA 설정
+st.markdown("""
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#ff6b6b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="하드론">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiBmaWxsPSIjRkY2QjZCIi8+Cjx0ZXh0IHg9Ijk2IiB5PSIxMTAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI4MCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfmoE8L3RleHQ+Cjwvc3ZnPg==">
+""", unsafe_allow_html=True)
+
+# 기존 페이지 설정
 st.set_page_config(
-    page_title="하드론 택배 스테이션",
-    page_icon="📦",
+    page_title="하드론 드론 스테이션",
+    page_icon="🚁",
     layout="wide"
 )
-
 # 사이드바 설정
 st.sidebar.title("🛠️ 시스템 설정")
 auto_refresh = st.sidebar.checkbox("자동 새로고침 (5초)", value=True)
